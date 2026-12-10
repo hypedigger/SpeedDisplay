@@ -2912,8 +2912,10 @@ function applyViewerScale(): void {
     viewerImg.style.height = `${h1}px`;
     viewerImg2.style.width = `${Math.max(0, w - w1)}px`;
     viewerImg2.style.height = `${h1}px`;
-    // The left page's delete button sits in ITS bottom-right corner.
+    // Both buttons meet at the fold: bottom-right of the left page,
+    // bottom-left of the right one, a short hop apart for the mouse.
     viewerDel1.style.left = `${w1 - viewerDel1.offsetWidth - 12}px`;
+    viewerDel2.style.left = `${w1 + 12}px`;
     rotEl0.style.width = `${w}px`;
     rotEl0.style.height = `${h1}px`;
     viewerScroll.classList.toggle(

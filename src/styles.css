@@ -1723,7 +1723,6 @@ tr.drop-target td {
    instead of the single one on the right edge of the screen. */
 .page-del { display: none; bottom: 12px; z-index: 1; background: rgba(0, 0, 0, 0.45); }
 .page-del:hover { background: rgba(224, 85, 85, 0.6); }
-#viewer-del2 { right: 12px; }
 #viewer.in-spread .page-del { display: block; }
 #viewer.in-spread #viewer-del,
 #viewer.v-hide-del .page-del { display: none !important; }
